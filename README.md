@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 DevOps-Production-Project/
 
 README.md
@@ -10,3 +11,6 @@ argocd/
 monitoring/
 .github/workflows/
 screenshots/
+=======
+# Production-DevOps-Project
+>>>>>>> f42f884c8249b0446a4974d060f4b2b0ce06ab87
